@@ -303,6 +303,19 @@
     "ui": "CLI"
 },
 {
+    "name": "Postal",
+    "id": "postal",
+    "descr": "Keyboard-driven terminal email client for Gmail, Outlook, iCloud and any IMAP server, shows HTML mail with its layout.",
+    "url": "https://postalmail.dev",
+    "license": "BSD-like",
+    "languages": [ "Rust" ],
+    "category": "E-mail related",
+    "type": "apps",
+    "comments": [ "Has an optional [plugin for Neovim](https://github.com/kryptamine/postal/tree/main/nvim) for writing mail." ],
+    "ui": "terminal",
+    "added": 1798578021
+},
+{
     "name": "sup",
     "id": "sup",
     "descr": "A console-based e-mail client for people with a lot of e-mail.",
